@@ -1,0 +1,10 @@
+{
+  "name": "js-learning-red-book-4",
+  "version": "1.0.0",
+  "description": "《JavaScript 高级程序设计》第4版 - 章节代码示例",
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate-examples.mjs",
+    "demo": "node scripts/run-demo.mjs"
+  }
+}
